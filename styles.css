@@ -1,0 +1,416 @@
+body {
+    background-color:  #282b34;
+    /* displar: flex;*/
+    margin-top: 50px;
+    font-family: sans-serif;
+}
+
+
+.card {
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    gap:53px ;
+    padding: 40px;
+    border-radius: 32px;
+}
+
+.card-block {
+}
+
+.badge {
+    background-color: #191919;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 27px;
+    width: fit-content;
+    padding: 0 16px;
+    border-radius: 6px;
+    margin-bottom: 48px;
+}
+
+.episode {
+    color: #118DA8;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 27px;
+}
+
+
+.title {
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 70.4px;
+    color: #fff;
+    margin-bottom: 28px;
+}
+
+
+.subtitle {
+    color: #FFFFFFB2;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 33px;
+    margin-bottom: 18px;
+}
+
+.btn {
+    background-color:#118DA8 ;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    color:#fff ;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 15px 12px 20px;
+}
+
+.card2 {
+    padding: 20px 20px 30px 20px;
+    background-color: #E1EDE6;
+    width: fit-content;
+}
+
+.author {
+    color: #86928B;
+    font-weight: 500g;
+    font-size: 18px;
+    line-height: 100%;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.name {
+    color: #2C2D35;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 100%;
+    margin-bottom: 8px;
+}
+
+.materials {
+    color: #2C2D35;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    margin-bottom: 30px;
+}
+
+
+.price {
+    color: #598D66;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 100%;
+    margin-bottom: 20px;
+}
+
+
+.btn2 {
+    border: 1px solid #598D66;
+    color:#598D66 ;
+    background-color: transparent;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    padding: 21px 106px;
+}
+
+.card3 {
+    background-color: #fff;
+    width: 360px;
+    height: 610px;
+     border: 1px solid gray;
+    border-radius: 8px;
+}
+
+.forPadding {
+    padding: 16px;
+}
+
+
+.name1 {
+    color: #009AF0;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    margin-bottom: 16px;
+}
+
+.content {
+color: #202842;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    margin-bottom: 16px;
+}
+
+
+.block {
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+}
+
+
+.avatar {
+    width:38px;
+    height: 38px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.userName {
+    color: #202842 ;
+    font-weight:600;
+    line-height: 18px;
+    margin-bottom: 4px;
+}
+
+.date {
+    color: #1E1E1E80 ;
+    font-weight:600;
+    line-height: 12px;
+}
+
+.btn3 {
+    background-color:#009AF0 ;
+    color:#FFFFFF;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    padding: 8px 16px;
+    border: none;
+}
+
+
+.card4 {
+    background-color: #FFFFFF;
+    width: 380px;
+    height:582px ;
+}
+
+
+.box1 {
+    padding: 50px 89px 50px 44px;
+}
+
+.title1 {
+    color:#2E363E ;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 143%;
+    margin-bottom: 12px;
+}
+
+
+.description {
+    color:#2E363E;
+     font-weight:400;
+    font-size: 16px;
+    line-height: 150%;
+    margin-bottom:24px;
+}
+
+
+.cost {
+    color: #434B53;
+    font-weight:500;
+    font-size: 24px;
+    line-height: 150%;
+    margin-bottom: 14px;
+}
+
+.btn4 {
+    background-color: #FED84C;
+    font-weight:500;
+    font-size: 18px;
+    line-height: 152%;
+    border-radius: 8px;
+    border: none;
+    padding: 20px 40px;
+}
+
+
+.flex {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+.card21 {
+    width: 1300px;
+    height: 545px;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    gap:53px ;
+    padding: 40px;
+    border-radius: 32px;
+}
+
+
+
+.card-block {
+}
+
+.gear {
+    background-color: #191919;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    width: fit-content;
+    padding: 0 16px;
+    border-radius: 6px;
+    margin-bottom: 48px;
+}
+
+.episode21 {
+    color: #118DA8;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 27px;
+}
+
+
+.title21 {
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 70.4px;
+    color: #fff;
+    margin-bottom: 28px;
+}
+
+
+.subtitle21 {
+    color: #FFFFFFB2;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 33px;
+    margin-bottom: 18px;
+}
+
+.btn21 {
+    background-color:#118DA8 ;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    color:#fff ;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 15px 12px 20px;
+}
+
+
+
+.card22 {
+    padding: 20px;
+    gap: 150px;
+    background-color: #E1EDE6;
+    width: fit-content;
+}
+
+.author22 {
+    color: #86928B;
+    font-weight: 500g;
+    font-size: 16px;
+    line-height: 100%;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.name22 {
+    color: #2C2D35;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 100%;
+    margin-bottom: 10px;
+}
+
+.materials22 {
+    color: #2C2D35;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    margin-bottom: 30px;
+}
+
+
+.price22 {
+    color: #598D66;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 100%;
+    margin-bottom: 20px;
+}
+
+
+.btn22 {
+    border: 1px solid #598D66;
+    color:#598D66 ;
+    background-color: transparent;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    width: 250px;
+    height: 50px;
+}
+
+
+.card23 {
+    background-color: #FFFFFF;
+    color: #C2C6D00F;
+    width: 380px;
+    height: 582px;
+} 
+
+
+.card24 {
+   background-color: #0C0B15;
+    width: 330px;
+    height: 400px;
+   
+} 
+
+.title24 {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 27px;
+    margin-top: 18.3px;
+    margin-left: 27.21px;
+}
+
+
+.text24 {
+    color: #809FB8;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 21px;
+    margin-left: 27.21px;
+}
+
+
+.name24 {
+    color: #809FB8;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 22px;
+    margin-top: 24.7px;
+    margin-bottom: 26.63px;
+    margin-left: 27.21px;
+}
+
+.pain24 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 21.7px;
+    margin-left: 27.21px;
+    padding-right: 27.21px;
+}
